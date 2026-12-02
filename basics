@@ -25,4 +25,7 @@ CREATE DATABASE career_db; - To create a database
 
 C:
 nano (file name) - To create a file and edit it
+To compile:
 gcc (fine name).c -o (file name)
+To run:
+./(file name)
