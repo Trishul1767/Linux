@@ -29,3 +29,6 @@ To compile:
 gcc (fine name).c -o (file name)
 To run:
 ./(file name)
+
+python:
+nano file name.py - to create a file and edit it
