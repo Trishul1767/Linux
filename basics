@@ -32,3 +32,4 @@ To run:
 
 python:
 nano file name.py - to create a file and edit it
+python3 
