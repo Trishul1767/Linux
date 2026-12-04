@@ -27,10 +27,11 @@ C:
 nano (file name) - To create a file and edit it
 To compile:
 gcc (fine name).c -o (file name)
-Part	Meaning
-gcc	Calls the C compiler
-hello.c	Your source code
--o	Specifies output filename
+Part	        Meaning
+gcc	          Calls the C compiler
+file name.c	  Your source code
+-o	          Specifies output filename
+hello	        Compiled executable
 To run:
 ./(file name)
 
