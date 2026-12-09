@@ -1,9 +1,17 @@
 sudo service postgresql start - To start the postgresql
 sudo -u postgres psql - To get into the console
+
 CREATE DATABASE career_db; - To create a database
 sudo -u postgres psql -d career_db - This opens psql and connects directly to the created career_db.
+
 \q - To exit
 COMMIT;
 
 \dt - To see all the tables
 \l - To see the databases
+ mv - To Reaname the file/directory. or move the file from one location to other location.
+grep - Searches through a specified file name and prints all the lines that match the pattern.
+grep -i gitam f1.txt
+vi <file name>
+head - Prints the first N lines of a given file content.
+tail - last n lines (tail -c (file name)). 
