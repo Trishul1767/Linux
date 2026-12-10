@@ -9,4 +9,4 @@ COMMIT;
 
 \dt - To see all the tables
 \l - To see the databases
-SERIAL NUMBER - To start from 1 and increment one by one
+SERIAL - To start from 1 and increment one by one
